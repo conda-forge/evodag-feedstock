@@ -1,5 +1,5 @@
 {% set name = "evodag" %}
-{% set version = "0.18.0" %}
+{% set version = "0.19.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 495d61e8a03ded4ce3dedd09952e9e1709a88f6e42596defe9a6b34aba7a57cd
+  sha256: d78ef4a4826911d17fae4fced85c37ad4894d1848281a1a24ab9163bc7d4996b
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
